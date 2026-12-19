@@ -314,7 +314,7 @@ export const WHITELIST_CASE_STAFF = {
     },
 } as const satisfies SpecObjectFor<WhitelistCaseStaff>;
 
-const WHITELIST_ADMIN_LIST_STATUSES = ["pending", "denied"] as const;
+const WHITELIST_ADMIN_LIST_STATUSES = ["pending", "denied", "accepted"] as const;
 
 export interface WhitelistAdminListQuery {
     status?: (typeof WHITELIST_ADMIN_LIST_STATUSES)[number];
