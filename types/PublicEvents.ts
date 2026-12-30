@@ -1,7 +1,7 @@
 import type { SpecObject } from "./Util";
 import type { OAS } from "../global/OAS";
 
-export type PublicEventServerId = "1" | "2";
+export type PublicEventServerId = "109403" | "109404" | "109405";
 export const PUBLIC_EVENT_CATEGORIES = ["pvp", "survival", "minigame", "modifier"] as const;
 export type PublicEventCategory = (typeof PUBLIC_EVENT_CATEGORIES)[number];
 export type PublicEventStatus = "queued" | "reserved" | "starting" | "uncertain";
@@ -175,7 +175,7 @@ export function eventObject(
         },
     };
 }
-export const EVENT_SERVER_ID = eventEnum(["1", "2"]);
+export const EVENT_SERVER_ID = eventEnum(["109403", "109404", "109405"]);
 export const EVENT_ORDER_ID = eventInteger(1);
 export const EVENT_ITEM_ID = eventInteger(1);
 export const EVENT_CATEGORY = eventEnum([...PUBLIC_EVENT_CATEGORIES]);
